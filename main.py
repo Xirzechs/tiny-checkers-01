@@ -46,12 +46,12 @@ def E(B,W,K,s):
  m=B
  while m:
   b=m&-m;m^=b;f=b.bit_length()-1
-  if(K>>f)&1:a+=300;p+=Y[f]
+  if(K>>f)&1:a+=130;p+=Y[f]
   else:a+=100;p+=M[f]
  m=W
  while m:
   b=m&-m;m^=b;f=b.bit_length()-1;g=31-f
-  if(K>>f)&1:a-=300;p-=Y[g]
+  if(K>>f)&1:a-=130;p-=Y[g]
   else:a-=100;p-=M[g]
  n=(B|W).bit_count()
  z=a+p+int(a*(24-n)/96)
@@ -68,14 +68,14 @@ def N(B,W,K,s,y,d,a,b,p):
  ND[0]+=1
  if LM[0]and ND[0]>=LM[0]:AB[0]=True;return 0
  if y>=40:return 0
- z=G(B,W,K,s)
- if not z:return-MT+p
- if d<=0 and not(z[0]>>10):return E(B,W,K,s)
  h=(B,W,K,s,y)
  e=TT.get(h);tm=e[3]if e else-1
  if e and e[0]>=d:
   v=e[1]
   if e[2]==1 or(e[2]==2 and v>=b)or(e[2]==3 and v<=a):return v
+ z=G(B,W,K,s)
+ if not z:return-MT+p
+ if d<=0 and not(z[0]>>10):return E(B,W,K,s)
  o=[]
  for m in z:
   x=0
