@@ -54,7 +54,7 @@ def E(B,W,K,s):
   if(K>>f)&1:a-=130;p-=Y[g]
   else:a-=100;p-=M[g]
  n=(B|W).bit_count()
- z=a+p+int(a*(24-n)/96)
+ z=a+p+int(a*(24-n)/64)
  return z if s==0 else -z
 def A(B,W,K,s,m,y):
  f=m&31;t=(m>>5)&31;w=(m>>42)&1;c=(m>>10)^w<<32
